@@ -1,0 +1,62 @@
+// Single source of truth. Edit this file to update the whole site.
+export const profile = {
+  name: "Hemanth A S",
+  tagline: "Building Intelligent Digital Experiences.",
+  roles: "Full Stack Developer | Backend Engineer | AI Enthusiast",
+  status: "Aspiring Full Stack Developer, currently learning Backend Engineering.",
+  summary:
+    "Final-year B.Tech student who builds complete web applications: React/TypeScript frontends, Python (FastAPI/Flask) REST backends, SQL databases and AI API integrations.",
+  location: "Bengaluru, Karnataka",
+  email: "hemanthgowda0815@gmail.com",
+  phone: "+91 9148236289", // set to "" to hide publicly
+  linkedin: "https://www.linkedin.com/in/hemanth-a-s-314937306",
+  github: "https://github.com/hemanthgowda08",
+  githubUser: "hemanthgowda08",
+  leetcode: "https://leetcode.com/u/Hemanth_gowda08/",
+  education: { school: "Presidency University, Bengaluru", degree: "B.Tech, Information Science and Engineering", years: "2023 – 2027 (Expected)" },
+  resumes: [{ label: "Full Stack Developer", file: "/resumes/full-stack-developer.pdf" }],
+  openTo: "Full-Stack, React and Software Developer internship roles",
+  learning: ["Authenticated REST APIs with role-based access control", "Transaction-safe SQL and database migrations", "Hybrid retrieval and RAG pipelines", "Mixed-integer optimization with PuLP and HiGHS"],
+  hobbies: [
+    { name: "Bike riding", line: "Two wheels, open road.", color: "#FF4A1C" },
+    { name: "Travelling", line: "New places, new perspectives.", color: "#00D9FF" },
+    { name: "Gym", line: "Strength, built daily.", color: "#8B5CF6" },
+    { name: "Running", line: "One more kilometre.", color: "#22D3A5" },
+  ],
+  skills: {
+    Languages: ["Python", "JavaScript", "TypeScript", "Java", "SQL"],
+    Frontend: ["React", "Vite", "Tailwind CSS", "HTML", "CSS"],
+    Backend: ["Flask", "FastAPI", "REST APIs", "SQLAlchemy", "JWT Authentication", "Role-Based Access Control"],
+    Databases: ["SQLite", "PostgreSQL (fundamentals)", "Alembic migrations"],
+    "AI & Optimization": ["RAG", "Gemini API", "ChromaDB", "BM25", "PuLP", "HiGHS (MILP)"],
+    Tools: ["Git", "GitHub", "pytest", "VS Code", "Render", "Vercel"],
+  } as Record<string, string[]>,
+};
+
+export type Project = { id: string; color: string; title: string; kind: string; stack: string[]; points: string[]; code: string; demo?: string; featured?: boolean };
+export const projects: Project[] = [
+  { id: "folio", color: "#8B5CF6", title: "Folio", kind: "Gemini-powered RAG research workspace", featured: true,
+    stack: ["Python", "FastAPI", "React", "TypeScript", "SQLAlchemy", "Alembic", "SQLite", "ChromaDB", "Gemini API", "PyMuPDF", "Tesseract"],
+    points: ["Document Q&A workspace: FastAPI backend, SQLAlchemy models, Alembic migrations, React/TypeScript client, deployed on Render.",
+      "Hybrid retrieval: BM25 lexical search plus ChromaDB semantic search, merged with Reciprocal Rank Fusion.",
+      "PDF ingestion with PyMuPDF and Tesseract OCR, chunking, and evidence-linked citations.",
+      "Streaming answers via Server-Sent Events, user authentication, encrypted API-key handling."],
+    code: "https://github.com/hemanthgowda08/folio-rag", demo: "https://folio-rag-cnpp.onrender.com" },
+  { id: "shelter", color: "#FF4A1C", title: "Emergency Shelter Allocation System", kind: "Optimization-driven allocation service", featured: true,
+    stack: ["Python", "Flask", "PuLP", "HiGHS", "SQLite", "Leaflet", "OpenStreetMap", "pytest"],
+    points: ["Crisis shelter allocation modelled as a Mixed Integer Linear Program, solved with PuLP and HiGHS.",
+      "Capacity and priority constraints; objective balances travel distance and fairness across shelters.",
+      "Flask REST API (17 endpoints), SQLite persistence, Leaflet/OpenStreetMap dashboard, 21 pytest tests."],
+    code: "https://github.com/hemanthgowda08/shelter-allocation-system" },
+  { id: "saathi", color: "#22D3A5", title: "Saathi", kind: "AAC communication platform (team project)", featured: true,
+    stack: ["React", "Vite", "Python", "Flask", "SQLite", "Web Speech API"],
+    points: ["Communication board and sentence builder that speaks aloud via browser text-to-speech in English, Hindi and Kannada.",
+      "Saved phrases, accessibility preferences, deterministic phrase suggestions from usage data.",
+      "Flask REST persistence with SQLite for phrases, preferences and usage."],
+    code: "https://github.com/hemanthgowda08/aac-communication-system", demo: "https://aac-communication-system.vercel.app/" },
+  { id: "mediai", color: "#FF3D81", title: "MediAI", kind: "Symptom triage and hospital routing", stack: ["React 19", "Vite", "Tailwind CSS", "Google Maps API", "Google Places API", "Geolocation API"],
+    points: ["Responsive React 19 frontend with client-side rule-based triage that classifies symptom urgency, flags emergencies and suggests a hospital department.",
+      "Google Maps and Places integration with browser geolocation and manual-address lookup to find nearby hospitals, distances via the Haversine formula.",
+      "No backend; deployed on Vercel."],
+    code: "https://github.com/hemanthgowda08/med-ai", demo: "https://mediai-app.vercel.app/" },
+];
